@@ -6,6 +6,8 @@ Computer Engineering student focused on **quantum computing**, low-level systems
 - **Featured Project:** [CopilotKeyToVSCode](https://github.com/organon-qpu/CopilotKeyToVSCode) — Low-level keyboard hook to remap the Windows 11 Copilot key to launch VS Code.
 
 ---
+<details>
+<summary>🇪🇸 Español · Galego</summary>
 
 ### Hola, soy (`organon-qpu`)
 Estudiante de Ingeniería Informática enfocado en **computación cuántica**, sistemas de bajo nivel, optimización y desarrollo de herramientas prácticas.
@@ -22,3 +24,7 @@ Estudante de Engenharia Informática focado em **computaçom quântica**, sistem
 - **Interesses:** Computaçom quântica (correçom de erros quânticos e otimizaçom de compiladores), engenharia inversa / CTFs, eletrónica embarcada e simulaçom.
 - **Stack:** Python · C++ · HTML/CSS · Git · Linux (WSL2)
 - **Projeto destacado:** [CopilotKeyToVSCode](https://github.com/organon-qpu/CopilotKeyToVSCode) — Remapeamento da tecla Copilot no Windows 11 mediante um *hook* de teclado de baixo nível.
+
+
+</details>
+
